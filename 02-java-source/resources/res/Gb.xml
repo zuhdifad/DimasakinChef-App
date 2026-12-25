@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+        <TextView android:textSize="14sp" android:textStyle="bold" android:gravity="center" android:layout_width="30dp" android:layout_height="30dp" android:text="1 x" android:fontFamily="@font/balsamiq_sans"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_weight="1">
+            <TextView android:textSize="14sp" android:textStyle="bold" android:id="@+id/txtNama" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="NAMA SAYA NAMA" android:fontFamily="@font/balsamiq_sans"/>
+            <TextView android:textSize="12sp" android:id="@+id/txtAlamat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ALAMAT SAYA" android:fontFamily="@font/balsamiq_sans"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:padding="2dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="2">
+            <TextView android:textColor="#03a9f4" android:id="@+id/btnUpdate" android:layout_width="match_parent" android:layout_height="match_parent" android:text="stts" android:layout_weight="1" android:fontFamily="@font/balsamiq_sans"/>
+            <TextView android:id="@+id/btnDelete" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:text="Rp5000" android:layout_weight="1"/>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="5dp"/>
+</LinearLayout>

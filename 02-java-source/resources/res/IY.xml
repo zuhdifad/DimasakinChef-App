@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:shape="rectangle">
+    <item>
+        <shape>
+            <stroke android:width="4dp" android:color="#92cccccc"/>
+            <padding android:left="3dp" android:top="1dp" android:right="1dp" android:bottom="3dp"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="#8e6c43"/>
+            <corners android:radius="20dp"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,53 @@
+// App module for the reconstructed Dimasakin Chef project.
+// Dependencies were inferred from the APK's META-INF markers and imports — not from
+// an original build file, which was never inside the APK.
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.fildzah.apk.dimasakinchef'
+    compileSdk 31
+
+    defaultConfig {
+        applicationId "com.fildzah.apk.dimasakinchef"
+        minSdk 21
+        targetSdk 31
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // The decoded resources contain apktool-era private names; keep aapt2 lenient.
+    aaptOptions {
+        cruncherEnabled = false
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.4.2'
+    implementation 'androidx.core:core:1.8.0'
+    implementation 'com.google.android.material:material:1.6.1'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.viewpager2:viewpager2:1.0.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.4.1'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.github.bumptech.glide:glide:4.13.2'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.13.2'
+
+    // jcenter-era slider used on the home screen. If Gradle cannot resolve this,
+    // replace the widget with ViewPager2 — nothing else depends on it.
+    implementation 'com.daimajia.slider:library:1.1.5'
+}

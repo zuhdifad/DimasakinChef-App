@@ -1,0 +1,89 @@
+.class public final Landroidx/core/graphics/BitmapCompat;
+.super Ljava/lang/Object;
+.source "BitmapCompat.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/core/graphics/BitmapCompat$Api19Impl;,
+        Landroidx/core/graphics/BitmapCompat$Api17Impl;
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 95
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static getAllocationByteCount(Landroid/graphics/Bitmap;)I
+    .locals 2
+
+    .line 89
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x13
+
+    if-lt v0, v1, :cond_0
+
+    .line 90
+    invoke-static {p0}, Landroidx/core/graphics/BitmapCompat$Api19Impl;->getAllocationByteCount(Landroid/graphics/Bitmap;)I
+
+    move-result p0
+
+    return p0
+
+    .line 92
+    :cond_0
+    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getByteCount()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static hasMipMap(Landroid/graphics/Bitmap;)Z
+    .locals 2
+
+    .line 48
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x11
+
+    if-lt v0, v1, :cond_0
+
+    .line 49
+    invoke-static {p0}, Landroidx/core/graphics/BitmapCompat$Api17Impl;->hasMipMap(Landroid/graphics/Bitmap;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static setHasMipMap(Landroid/graphics/Bitmap;Z)V
+    .locals 2
+
+    .line 76
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x11
+
+    if-lt v0, v1, :cond_0
+
+    .line 77
+    invoke-static {p0, p1}, Landroidx/core/graphics/BitmapCompat$Api17Impl;->setHasMipMap(Landroid/graphics/Bitmap;Z)V
+
+    :cond_0
+    return-void
+.end method

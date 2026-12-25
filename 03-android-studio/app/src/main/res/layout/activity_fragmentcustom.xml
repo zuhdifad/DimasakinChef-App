@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/coordinatorlayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:titleTextColor="@color/cardview_light_background" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/framecontainer" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="bottom|center" android:id="@id/fab" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip" android:src="@drawable/ic_add" android:layout_alignParentBottom="true" />
+        <com.fildzah.apk.dimasakinchef.test.CustomBottomNavigationView1 android:layout_gravity="bottom" android:id="@id/customBottomBar" android:background="@color/colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:labelVisibilityMode="labeled" />
+    </FrameLayout>
+</RelativeLayout>

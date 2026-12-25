@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:background="@drawable/backgrounwhite" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <de.hdodenhof.circleimageview.CircleImageView android:background="@drawable/backgrounwhite" android:padding="10dp" android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/salad"/>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1">
+                <TextView android:textSize="14sp" android:id="@+id/namamasakan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="Nama Masakan" android:fontFamily="@font/balsamiq_sans"/>
+                <TextView android:textSize="12sp" android:id="@+id/namacus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="Nama " android:fontFamily="@font/balsamiq_sans"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="2">
+                <TextView android:textSize="14sp" android:id="@+id/stts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="Bekasi" android:fontFamily="@font/balsamiq_sans"/>
+                <TextView android:textSize="12sp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="2Km" android:fontFamily="@font/balsamiq_sans"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp">
+            <TextView android:textSize="12sp" android:id="@+id/nmabahan" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-10dp" android:text="Diana Sudan memiliki bahan : Jagung," android:layout_weight="1" android:fontFamily="@font/balsamiq_sans"/>
+            <TextView android:textSize="14sp" android:textColor="#000" android:gravity="right" android:id="@+id/total" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:text="15.000" android:layout_weight="1" android:fontFamily="@font/balsamiq_sans"/>
+            <Button android:textSize="14sp" android:background="@drawable/backgrounbrown" android:visibility="gone" android:layout_width="150dp" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="Tolak" android:fontFamily="@font/balsamiq_sans"/>
+        </LinearLayout>
+        <Button android:textSize="12sp" android:textColor="#fff" android:layout_gravity="right" android:id="@+id/btnUpdate" android:background="@drawable/backgroun" android:layout_width="150dp" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Pesanan diTerima" android:fontFamily="@font/balsamiq_sans"/>
+    </LinearLayout>
+</LinearLayout>

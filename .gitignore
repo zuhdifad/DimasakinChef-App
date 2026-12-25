@@ -1,0 +1,19 @@
+# ---- Build outputs (regenerate with ./tools/build.sh) ----
+build/
+01-rebuildable-project/build/
+03-android-studio/**/build/
+03-android-studio/.gradle/
+
+# ---- Toolchain binaries (reinstall per 04-docs/03-build-and-sign.md) ----
+# Keep the scripts and the signing keystore, ignore the heavy self-contained tools.
+tools/jdk/
+tools/jadx/
+tools/apktool.jar
+tools/apksigner.jar
+
+# ---- Node / Expo ----
+05-expo-app/node_modules/
+05-expo-app/.expo/
+
+# ---- macOS ----
+.DS_Store

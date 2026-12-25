@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <EditText android:id="@+id/editText1" android:background="#ffffffef" android:padding="10dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="200dp" android:layout_marginTop="65dp" android:hint="Type your WhatsApp message here ...." android:ems="10" android:layout_alignParentTop="true" android:layout_centerHorizontal="true"/>
+    <TextView android:textSize="18dp" android:textColor="#000" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="Daftar Chef" android:fontFamily="@font/balsamiq_sans"/>
+    <LinearLayout android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14sp" android:textColor="#000" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Area  :" android:fontFamily="@font/balsamiq_sans"/>
+        <Spinner android:theme="@style/AppTheme" android:entries="@array/Reson" android:id="@+id/spinnerAlasan" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <ListView android:id="@+id/listchef" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

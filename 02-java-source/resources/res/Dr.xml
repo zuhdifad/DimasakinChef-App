@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="15dp" android:layout_marginEnd="15dp">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/background" android:layout_width="match_parent" android:layout_height="60dp">
+        <TextView android:textSize="16sp" android:textColor="#000" android:gravity="center_vertical" android:id="@+id/menu" android:padding="15dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sayur Bening " android:fontFamily="@font/balsamiq_sans"/>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1">
+            <TextView android:textSize="11sp" android:textColor="#8e7c7c" android:gravity="right" android:id="@+id/kategori" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Easy Food" android:fontFamily="@font/balsamiq_sans"/>
+            <TextView android:textSize="11sp" android:textColor="#8e7c7c" android:gravity="right" android:id="@+id/harga" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Easy Food" android:fontFamily="@font/balsamiq_sans"/>
+        </LinearLayout>
+        <TextView android:textSize="18sp" android:textColor="#000" android:gravity="center_vertical" android:id="@+id/no" android:background="@drawable/background" android:padding="15dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70dp" android:text="Sayur Bening " android:drawableRight="@drawable/ic_down" android:fontFamily="@font/balsamiq_sans"/>
+        <CheckBox android:id="@+id/chbContent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:layout_alignParentRight="true" android:layout_centerVertical="true"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_marginEnd="10dp">
+        <TextView android:textSize="16sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Masukan Data" android:fontFamily="@font/balsamiq_sans"/>
+        <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Nama : " android:fontFamily="@font/balsamiq_sans"/>
+        <EditText android:background="@drawable/backgrounwhite" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:hint="Namaa.."/>
+        <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="No TLp : " android:fontFamily="@font/balsamiq_sans"/>
+        <EditText android:background="@drawable/backgrounwhite" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:hint="Notlp.."/>
+        <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email : " android:fontFamily="@font/balsamiq_sans"/>
+        <EditText android:background="@drawable/backgrounwhite" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:hint="Email.."/>
+        <TextView android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Password : " android:fontFamily="@font/balsamiq_sans"/>
+        <EditText android:background="@drawable/backgrounwhite" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:hint="Password.."/>
+        <Button android:textColor="#fff" android:layout_gravity="left" android:id="@+id/tambah" android:background="@drawable/backgroun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Tambah" android:fontFamily="@font/balsamiq_sans"/>
+    </LinearLayout>
+</LinearLayout>

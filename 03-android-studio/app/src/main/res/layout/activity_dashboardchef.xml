@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/bgatas" android:layout_width="fill_parent" android:layout_height="200.0dip">
+        <ImageView android:layout_gravity="right" android:id="@id/out" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/ic_logout" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff93836c" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-25.0dip" android:text="Dashboard" android:drawableLeft="@drawable/ic_dashboard" android:fontFamily="@font/balsamiq_sans" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip">
+            <de.hdodenhof.circleimageview.CircleImageView android:id="@id/foto" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/userr" />
+            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="0.0dip" android:text="Halo , " android:fontFamily="@font/balsamiq_sans" />
+            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/nama" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="0.0dip" android:text="My Dashboard" android:fontFamily="@font/balsamiq_sans" android:elevation="10.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-60.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+                <LinearLayout android:background="@drawable/backgrounwhite" android:layout_width="180.0dip" android:layout_height="200.0dip" android:layout_marginLeft="10.0dip">
+                    <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Saldo Anda" android:drawableTop="@drawable/ic_dolar" android:fontFamily="@font/balsamiq_sans" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:background="@drawable/backgrounwhite" android:layout_width="100.0dip" android:layout_height="95.0dip">
+                        <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Total Order Hari ini" android:fontFamily="@font/balsamiq_sans" />
+                    </LinearLayout>
+                    <LinearLayout android:background="@drawable/backgrounwhite" android:layout_width="100.0dip" android:layout_height="95.0dip" android:layout_marginTop="10.0dip">
+                        <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Total Order bulan ini" android:fontFamily="@font/balsamiq_sans" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <HorizontalScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                <LinearLayout android:orientation="horizontal" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:textColor="#ffffffff" android:background="@drawable/backgroun" android:layout_width="150.0dip" android:layout_height="wrap_content" android:text="Order Masuk" />
+                    <Button android:textColor="#ffffffff" android:background="@drawable/backgrounbrown" android:layout_width="150.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="Sedang Proses" />
+                    <Button android:textColor="#ffffffff" android:background="@drawable/backgroun" android:layout_width="150.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="Selesai" />
+                    <Button android:textColor="#ffffffff" android:background="@drawable/backgrounbrown" android:layout_width="150.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="Dibatalkan" />
+                </LinearLayout>
+            </HorizontalScrollView>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="250.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="10.0dip">
+                <ListView android:id="@id/listpesanan" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

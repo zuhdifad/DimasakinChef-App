@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_marginEnd="10dp">
+        <LinearLayout android:gravity="bottom|center_vertical|center_horizontal|center" android:orientation="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginLeft="0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/background" android:padding="10dp" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="1dp">
+                <TextView android:textSize="21sp" android:textColor="#000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Izin" android:fontFamily="@font/balsamiq_sans"/>
+                <TextView android:textSize="11sp" android:textColor="#000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Menu Form Pengajuan Izin" android:fontFamily="@font/balsamiq_sans"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="left" android:orientation="vertical" android:id="@+id/gmbr" android:layout_width="100dp" android:layout_height="100dp" android:layout_marginLeft="10dp" android:layout_marginTop="-200dp">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@+id/fotoloc" android:background="@drawable/backgroun" android:layout_width="100dp" android:layout_height="90dp" android:src="@drawable/logochef"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

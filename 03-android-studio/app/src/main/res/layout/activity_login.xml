@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip">
+        <ImageView android:layout_gravity="center" android:layout_width="300.0dip" android:layout_height="300.0dip" android:layout_marginTop="40.0dip" android:src="@drawable/logochef" />
+        <TextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email : " android:fontFamily="@font/balsamiq_sans" />
+        <EditText android:id="@id/email" android:background="@drawable/backgrounwhite" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:drawableRight="@drawable/ic_email" />
+        <TextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="Password : " android:fontFamily="@font/balsamiq_sans" />
+        <com.google.android.material.textfield.TextInputLayout android:textColorHint="#6dffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:passwordToggleEnabled="true">
+            <EditText android:id="@id/password" android:background="@drawable/backgrounwhite" android:padding="1.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:hint="Password.." android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="Klik Jika kamu Chef" android:fontFamily="@font/balsamiq_sans" />
+        <CheckBox android:textSize="14.0sp" android:id="@id/chefalret" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chef" android:fontFamily="@font/balsamiq_sans" />
+        <Button android:textColor="#ffffffff" android:layout_gravity="left" android:id="@id/Login" android:background="@drawable/backgroun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="masuk" android:fontFamily="@font/balsamiq_sans" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:padding="10dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:textColor="#000" android:layout_gravity="center" android:id="@+id/btnGetSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp" android:text="Klik Bahan yang ada di rumah mu " android:drawableRight="@drawable/ic_down" android:fontFamily="@font/commissioner_thin"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:textColor="#fff" android:layout_gravity="right" android:id="@+id/cook" android:background="@drawable/backgroun" android:padding="10dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Masukan Ke Keranjang" android:fontFamily="@font/commissioner_thin"/>
+</LinearLayout>

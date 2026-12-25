@@ -1,0 +1,13 @@
+// Reconstructed from the decompiled APK. NOT verified to sync or compile.
+// See README.md in this folder before trying.
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "DimasakinChef"
+include ':app'
