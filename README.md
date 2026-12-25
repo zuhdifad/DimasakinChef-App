@@ -1,8 +1,4 @@
-# Dimasakin Chef V2 — decompiled, readable, rebuildable
-
-The original `Dimasakin Chef V2.apk` (6.6 MB) taken apart on this machine, with a
-project tree you can edit and rebuild into a signed, installable APK.
-
+# Dimasakin Chef
 Everything below was **verified on this machine**, not assumed:
 
 | Step | Tool | Result |
